@@ -1,0 +1,111 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+.custom_sl{
+    @apply bg-blue-500 text-white py-2 rounded w-full hover:bg-blue-600;
+}
+
+.custom_pl{
+    @apply absolute inset-y-0 right-0 pr-3 flex items-center text-gray-600;
+}
+
+.custom_hl{
+    @apply font-bold text-center text-gray-900 mb-4;
+}
+
+.custom_bl{
+    @apply bg-gray-100 h-screen flex items-center justify-center;
+}
+
+.custom_dl{
+    @apply bg-white shadow-md rounded px-8 py-6 w-full max-w-sm;
+}
+
+.custom_ll{
+    @apply block text-gray-900 font-bold mb-2;
+}
+
+.custom_login{
+    @apply w-full px-3 py-2 border border-gray-300 rounded;
+}
+
+.custom_menu {
+    @apply bg-indigo-600 text-white hover:bg-indigo-700;
+}
+
+.custom_a{
+    @apply flex items-center p-2 rounded hover:bg-gray-700;
+}
+
+.custom_form{
+    @apply flex items-center;
+}
+
+.custom_div{
+    @apply mb-4;
+}
+
+.custom_label{
+    @apply block font-bold mb-2;
+}
+
+.custom_input{
+    @apply w-full px-3 py-2 border border-gray-300 rounded;
+}
+
+.custom_validasi{
+    @apply w-full px-3 py-2 border border-red-500 rounded;
+}
+
+.custom_cari{
+    @apply w-full px-3 py-1 border border-gray-300 rounded;
+}
+
+.custom_table{
+    @apply mt-3 table-auto w-full border-collapse border border-gray-300;
+}
+
+.custom_th{
+    @apply border border-gray-300 px-4 py-2 text-left;
+}
+
+.custom_td{
+    @apply border border-gray-300 px-4 py-2;
+}
+
+.custom_td1{
+    @apply px-4 py-2;
+}
+
+.custom_tbl_tbh{
+    @apply bg-blue-500 text-white px-2 py-1 rounded hover:bg-blue-600;
+}
+
+.custom_tbl_det{
+    @apply bg-green-500 text-white px-2 py-1 rounded hover:bg-green-600;
+}
+
+.custom_tbl_edt{
+    @apply bg-orange-500 text-white px-2 py-1 rounded hover:bg-orange-600;
+}
+
+.custom_tbl_hps{
+    @apply bg-red-500 text-white px-2 py-1 rounded hover:bg-red-600;
+}
+
+.custom_h3{
+    @apply text-xl font-bold mb-3 border-b pb-3;
+}
+
+.custom_tr{
+    @apply bg-gray-100;
+}
